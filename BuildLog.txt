@@ -6,33 +6,33 @@ Initializing script modules...
 Total script module initialization time: 0.18 s.
 Using B:\VisualStudio\Community\MSBuild\Current\Bin\MSBuild.exe
 Executing commands...
-Copying 96 file(s) using max 64 thread(s)
+Copying 166 file(s) using max 64 thread(s)
 Reading plugin from B:\Projects\XFireDemo\Builds\XFire\HostProject\Plugins\XFire\XFire.uplugin...
 Building plugin for host platforms: Win64
-Running: B:\UnrealEngine\UE_5.8\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealEditor Win64 Development -Project="B:\Projects\XFireDemo\Builds\XFire\HostProject\HostProject.uproject" -plugin="B:\Projects\XFireDemo\Builds\XFire\HostProject\Plugins\XFire\XFire.uplugin" -noubtmakefiles -manifest="B:\Projects\XFireDemo\Builds\XFire\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealEditor-Win64-Development.txt"
-Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealEditor-Win64-Development.txt
-HostProject.uproject is has no code, but is being treated as a code-based project for platforms Android, IOS, Linux, Mac, TVOS, Win64 because: GameplayInsights plugin is disabled. Creating temporary .Target.cs files.
+Running: B:\UnrealEngine\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealEditor Win64 Development -Project="B:\Projects\XFireDemo\Builds\XFire\HostProject\HostProject.uproject" -plugin="B:\Projects\XFireDemo\Builds\XFire\HostProject\Plugins\XFire\XFire.uplugin" -noubtmakefiles -manifest="B:\Projects\XFireDemo\Builds\XFire\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealEditor-Win64-Development.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealEditor-Win64-Development.txt
 Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
   Executing up to 8 processes, one per physical core
 UbaServer - Listening on 0.0.0.0:1345
 Creating makefile for UnrealEditor (no existing makefile)
+Warning: Plugin 'Fab' does not list plugin 'ToolsetRegistry' as a dependency, but module 'FabToolset' depends on module 'ToolsetRegistry'.
 UHT compiled-in object format Default
 Writing manifest to B:\Projects\XFireDemo\Builds\XFire\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml
 Building UnrealEditor...
 ===== Toolchain Information =====
-Using ISPC compiler (B:\UnrealEngine\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+Using ISPC compiler (B:\UnrealEngine\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
   Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
-Using Visual Studio 14.44.35228 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+Using Visual Studio 14.44.35230 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
 [Adaptive Build] Excluded from XFire unity file: XFire.cpp, XFireAsyncActions.cpp, XFireData.cpp, XFireInstance.cpp, XFireInterface.cpp, XFireProcessor.cpp, XFireWorldSubsystem.cpp
-=================================
+===== End Toolchain Information =====
 Using Unreal Build Accelerator local executor to run 13 action(s)
   CPU 8 physical cores, 16 logical cores
-  Memory 63.91 GB physical, 26.23 GB/67.91 GB committed
+  Memory 63.91 GB physical, 29.86 GB/67.91 GB committed
   UBA Storage capacity 40 GB
 [1/13] Compile Resource [x64] Default.rc2
 [2/13] Compile [x64] SharedPCH.UnrealEd.Cpp20.cpp
-[3/13] Compile [x64] XFireData.cpp
-[4/13] Compile [x64] XFire.cpp
+[3/13] Compile [x64] XFire.cpp
+[4/13] Compile [x64] XFireData.cpp
 [5/13] Compile [x64] XFireInterface.cpp
 [6/13] Compile [x64] XFireWorldSubsystem.cpp
 [7/13] Compile [x64] XFireAsyncActions.cpp
@@ -43,16 +43,15 @@ Using Unreal Build Accelerator local executor to run 13 action(s)
 [12/13] Link [x64] UnrealEditor-XFire.dll
 [13/13] WriteMetadata UnrealEditor.target [NoUba]
 
-Total time in Unreal Build Accelerator local executor: 41.95 seconds
-Output binary: B:\UnrealEngine\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
+Total time in Unreal Build Accelerator local executor: 42.12 seconds
+Output binary: B:\UnrealEngine\UE_5.9\Engine\Binaries\Win64\UnrealEditor.exe
 
 Result: Succeeded
-Total execution time: 50.49 seconds
-Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 11.1kb
-Took 50,90s to run dotnet.exe, ExitCode=0
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 16.1kb
+Took 51,30s to run dotnet.exe, ExitCode=0
 Building plugin for target platforms: Win64
-Running: B:\UnrealEngine\UE_5.8\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Development -Project="B:\Projects\XFireDemo\Builds\XFire\HostProject\HostProject.uproject" -plugin="B:\Projects\XFireDemo\Builds\XFire\HostProject\Plugins\XFire\XFire.uplugin" -noubtmakefiles -manifest="B:\Projects\XFireDemo\Builds\XFire\HostProject\Saved\Manifest-UnrealGame-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Development.txt"
-Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Development.txt
+Running: B:\UnrealEngine\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Development -Project="B:\Projects\XFireDemo\Builds\XFire\HostProject\HostProject.uproject" -plugin="B:\Projects\XFireDemo\Builds\XFire\HostProject\Plugins\XFire\XFire.uplugin" -noubtmakefiles -manifest="B:\Projects\XFireDemo\Builds\XFire\HostProject\Saved\Manifest-UnrealGame-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealGame-Win64-Development.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealGame-Win64-Development.txt
 Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
   Executing up to 8 processes, one per physical core
 UbaServer - Listening on 0.0.0.0:1345
@@ -61,14 +60,14 @@ UHT compiled-in object format Default
 Writing manifest to B:\Projects\XFireDemo\Builds\XFire\HostProject\Saved\Manifest-UnrealGame-Win64-Development.xml
 Building UnrealGame...
 ===== Toolchain Information =====
-Using ISPC compiler (B:\UnrealEngine\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+Using ISPC compiler (B:\UnrealEngine\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
   Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
-Using Visual Studio 14.44.35228 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+Using Visual Studio 14.44.35230 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
 [Adaptive Build] Excluded from XFire unity file: XFire.cpp, XFireAsyncActions.cpp, XFireData.cpp, XFireInstance.cpp, XFireInterface.cpp, XFireProcessor.cpp, XFireWorldSubsystem.cpp
-=================================
+===== End Toolchain Information =====
 Using Unreal Build Accelerator local executor to run 8 action(s)
   CPU 8 physical cores, 16 logical cores
-  Memory 63.91 GB physical, 24.75 GB/67.91 GB committed
+  Memory 63.91 GB physical, 29.72 GB/67.91 GB committed
   UBA Storage capacity 40 GB
 [1/8] Compile [x64] XFire.cpp
 [2/8] Compile [x64] XFireData.cpp
@@ -79,15 +78,14 @@ Using Unreal Build Accelerator local executor to run 8 action(s)
 [7/8] Compile [x64] XFireProcessor.cpp
 [8/8] Compile [x64] XFireInstance.cpp
 
-Total time in Unreal Build Accelerator local executor: 14.29 seconds
-Output binary: B:\UnrealEngine\UE_5.8\Engine\Binaries\Win64\UnrealGame.exe
+Total time in Unreal Build Accelerator local executor: 15.05 seconds
+Output binary: B:\UnrealEngine\UE_5.9\Engine\Binaries\Win64\UnrealGame.exe
 
 Result: Succeeded
-Total execution time: 17.43 seconds
-Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 7.4kb
-Took 17,64s to run dotnet.exe, ExitCode=0
-Running: B:\UnrealEngine\UE_5.8\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Shipping -Project="B:\Projects\XFireDemo\Builds\XFire\HostProject\HostProject.uproject" -plugin="B:\Projects\XFireDemo\Builds\XFire\HostProject\Plugins\XFire\XFire.uplugin" -noubtmakefiles -manifest="B:\Projects\XFireDemo\Builds\XFire\HostProject\Saved\Manifest-UnrealGame-Win64-Shipping.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Shipping.txt"
-Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Shipping.txt
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 10.9kb
+Took 18,97s to run dotnet.exe, ExitCode=0
+Running: B:\UnrealEngine\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Shipping -Project="B:\Projects\XFireDemo\Builds\XFire\HostProject\HostProject.uproject" -plugin="B:\Projects\XFireDemo\Builds\XFire\HostProject\Plugins\XFire\XFire.uplugin" -noubtmakefiles -manifest="B:\Projects\XFireDemo\Builds\XFire\HostProject\Saved\Manifest-UnrealGame-Win64-Shipping.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealGame-Win64-Shipping.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealGame-Win64-Shipping.txt
 Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
   Executing up to 8 processes, one per physical core
 UbaServer - Listening on 0.0.0.0:1345
@@ -95,14 +93,14 @@ Creating makefile for UnrealGame (no existing makefile)
 Writing manifest to B:\Projects\XFireDemo\Builds\XFire\HostProject\Saved\Manifest-UnrealGame-Win64-Shipping.xml
 Building UnrealGame...
 ===== Toolchain Information =====
-Using ISPC compiler (B:\UnrealEngine\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+Using ISPC compiler (B:\UnrealEngine\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
   Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
-Using Visual Studio 14.44.35228 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+Using Visual Studio 14.44.35230 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
 [Adaptive Build] Excluded from XFire unity file: XFire.cpp, XFireAsyncActions.cpp, XFireData.cpp, XFireInstance.cpp, XFireInterface.cpp, XFireProcessor.cpp, XFireWorldSubsystem.cpp
-=================================
+===== End Toolchain Information =====
 Using Unreal Build Accelerator local executor to run 8 action(s)
   CPU 8 physical cores, 16 logical cores
-  Memory 63.91 GB physical, 26.39 GB/67.91 GB committed
+  Memory 63.91 GB physical, 29.17 GB/67.91 GB committed
   UBA Storage capacity 40 GB
 [1/8] Compile [x64] XFire.cpp
 [2/8] Compile [x64] XFireInterface.cpp
@@ -113,15 +111,14 @@ Using Unreal Build Accelerator local executor to run 8 action(s)
 [7/8] Compile [x64] XFireProcessor.cpp
 [8/8] Compile [x64] XFireInstance.cpp
 
-Total time in Unreal Build Accelerator local executor: 11.54 seconds
-Output binary: B:\UnrealEngine\UE_5.8\Engine\Binaries\Win64\UnrealGame-Win64-Shipping.exe
+Total time in Unreal Build Accelerator local executor: 11.50 seconds
+Output binary: B:\UnrealEngine\UE_5.9\Engine\Binaries\Win64\UnrealGame-Win64-Shipping.exe
 
 Result: Succeeded
-Total execution time: 13.25 seconds
-Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 7.1kb
-Took 13,43s to run dotnet.exe, ExitCode=0
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 10.2kb
+Took 13,59s to run dotnet.exe, ExitCode=0
 Reading filter rules from B:\Projects\XFireDemo\Builds\XFire\HostProject\Plugins\XFire\Config\FilterPlugin.ini
 Loading FilterPluginWin64.ini
 BUILD SUCCESSFUL
-AutomationTool executed for 0h 1m 22s
+AutomationTool executed for 0h 1m 24s
 AutomationTool exiting with ExitCode=0 (Success)
